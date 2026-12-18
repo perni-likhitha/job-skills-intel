@@ -1,0 +1,20 @@
+.venv/
+venv/
+env/
+
+__pycache__/
+*.py[cod]
+
+.pytest_cache/
+.coverage
+htmlcov/
+
+.ipynb_checkpoints/
+.vscode/
+.DS_Store
+Thumbs.db
+# Large processed datasets
+Data/Processed/cleaned_postings.csv
+Data/Processed/jobs.parquet
+# Exclude all datasets
+Data/
