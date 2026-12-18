@@ -18,3 +18,4 @@ Data/Processed/cleaned_postings.csv
 Data/Processed/jobs.parquet
 # Exclude all datasets
 Data/
+test_env/
