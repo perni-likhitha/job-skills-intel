@@ -17,6 +17,16 @@ Job Market Skills Intelligence transforms job posting data into useful insights 
 - **Interactive Dashboard:** Presents key insights through a Streamlit application.
 - **Automated Testing:** Unit tests with Pytest and code coverage reporting.
 
+## Dashboard Screenshots
+
+### Resume Matcher
+![Resume Matcher](screenshots/resume-matcher.png)
+
+### Skills and Job Market Analytics
+![Skills Analytics 1](screenshots/skill-analytics-1.png)
+
+![Skills Analytics 2](screenshots/skill-analytics-2.png)
+
 ## Technologies Used
 
 | Category | Technologies |
